@@ -210,6 +210,7 @@ app.deflliama.tech
 app.dexscreener-home.net
 app-duckduckgo.com
 app-earthlink.com
+app-exodus.at
 app-exodus.com.co
 app-frontiermail.com
 app-juno.com
@@ -3732,6 +3733,8 @@ exodus-app.blog
 exodus-app.club
 exodus-app.nl
 exodus-app.org
+exodusapp.org
+exodusapp.us.com
 exodus-card-app-swid.vercel.app
 exod.us.com
 exodus.com.ag
@@ -3759,6 +3762,7 @@ expeditionfedex.com
 exploremanta.pages.dev
 expressa.shop
 extr7plm1.weebly.com
+ex-trustwallet.com
 eye-network.ru
 eyqmsq.icu
 ezchallenger.net
@@ -6465,6 +6469,7 @@ phantom-phi.vercel.app
 phantom.phn.gr.com
 phantom-s.at
 phantom-us.com
+phantom-wallet.co
 phantom-x.vercel.app
 phanton.cc
 phanton-wallet.fi-v2.to
@@ -9186,6 +9191,7 @@ www.nifty-mahavira.34-125-197-109.plesk.page
 www.nordlayer-vpn.com
 www.nordlayer-vpn.com 
 www.official-atomic.com
+www.official-exodus.com
 www.official-ledger.org
 www.official-phantom.com
 www.official-safepal.org
