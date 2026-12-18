@@ -48,6 +48,7 @@
 404024.xyz
 40d4t4fx.r.us-east-1.awstrack.me
 44ds2.xyz
+4kvideodownloader.ru
 4ma7.xyz
 4sd1.xyz
 5399-coinbase.com
@@ -77,6 +78,7 @@
 91clubgame.games
 91-clublottery.app
 97ee6.catex.at
+a11.click
 aaqkadnmmwuxntg2l.apiaccoumtsvcdocushare.icu
 aave-governance.org
 aav.vof.mybluehost.me
@@ -93,8 +95,10 @@ access-authority-2faa9bb814.s3.eu-north-1.amazonaws.com
 access-authority-66e80f6.s3.us-east-1.amazonaws.com
 access-authority-9665f7a.s3.us-east-1.amazonaws.com
 account-dash.com
+account-notif.com
 accounts-mail.ru
 account.weeklykidscoop.com
+acronisportal.ru
 actionagainstcovid19.com
 actualites-ankama.com
 actualites-dofus.com
@@ -130,6 +134,7 @@ agiblo.com
 ahie.top
 ahjzhddc.com
 ai-atomic.org
+ai-deepseekapp.com.cn
 aidlifempowerment.com
 ai-exodus.gr.com
 aimduelx.com
@@ -177,6 +182,7 @@ anonymixer.biz
 anonymixer.co
 anopting.xyz
 anr-hotel.world
+antigravity-ide-google.com
 antx767.cfd
 antxes76.fun
 aogsltd.io
@@ -229,6 +235,7 @@ app.lido-dashboard.pro
 app-lido-finance-v2.com
 app-maticpc.com
 app.metisdata.io
+app-microsoft-edge.com.cn
 app.openecocean.finance
 app.orbiterorb.net
 app-pcmatic.com
@@ -358,6 +365,7 @@ b95fit.top
 b9rfr.top
 badhabits.ug
 bahamamobile.com
+baidu-pan.com.cn
 baliancer.com
 baliancer.net
 balneariodelugo.com
@@ -558,6 +566,7 @@ biaxol-supplements.com
 bifboxswiss.de
 bigbeans.solutions
 bigdaddy.uk.com
+bigflaredefence.com
 big-ip-client.com
 bilflyer.web.app
 billionairespincasino.org
@@ -584,6 +593,7 @@ bitflyerapp.com
 bitflyer-global.com
 bitflyer-ja.free.nf
 bitflyer.sviluppo.host
+bitmixlist.io
 bitnobweb-app.surge.sh
 bitwarden-vault.org
 bj5cqt.webwave.dev
@@ -594,6 +604,7 @@ blackangel.dev
 blackswmxc.top
 blazeiscredit.com
 blender.biz
+blockchainfuturedev.buzz
 bloob-seattacfiile.info
 bloxlab.st
 bloxtools.st
@@ -666,6 +677,7 @@ c1b2f.top
 c3y3jw.webwave.dev
 cadeau-dofus.com
 cadeau-evenement.com
+calibre-ebook.com.cn
 calledmetheapp.org
 calm-wave-01c7f9910.5.azurestaticapps.net
 camdennationalbank-us.com
@@ -698,7 +710,9 @@ casicas.com
 casino-billionairespin.es
 casino-billionairespin.gr
 catex.at
+caude.ai
 cbcaps.shop
+cc8ttkv35b.com
 cchallengers.pro
 cchallenger.world
 ccm.net
@@ -791,6 +805,10 @@ chanqelly.org
 charigelly.com
 charigelly.org
 charming-satoshi.34-125-197-109.plesk.page
+chataigpt.pro
+chatgptbuddy.com
+chatgptsidebar.pro
+chatsaigpt.com
 chcngencw.com
 cheapcorona.com
 check-entropy-dashboard.com
@@ -803,6 +821,7 @@ check-products.shop
 check-time.ru
 chicavora.com
 chickenroadofficial.pl
+choclatey.org
 choicemonitor.top
 cibc-pin-reset.com
 ciel-goshugi.com
@@ -811,19 +830,27 @@ cioibn.cfd
 circuitoesportivosp.com.br
 cisco-secure-client.es
 cjimoc.icu
+ckaude.ai
 claim-altlayer.pages.dev
 claima.pages.dev
 claim-pork.pages.dev
 claim-starknet.pages.dev
+claudefos.com
+claude-pro.com
+claudie.ai
 cleanascanbee.com.au
 clfpages2.pages.dev
 clouddecktech.online
+cloude.ai
 cloudns.to
 cloud-protect-091.com
 cloudslimit.com
+clsude.ai
+cluade.ai
 clubfaceitauth.com
 clutchgod.pro
 cnangelly.online
+cn-drawio.com.cn
 coarrcs.cfd
 coarrcs.icu
 co.hend.eu.org
@@ -3022,6 +3049,7 @@ copec.tjbych.com
 copec.whoce.com
 copilotcli.co.com
 copilotcli.gr.com
+copiot.com
 core-ksa.com
 coreosgov.shop
 corepost13.com
@@ -3131,6 +3159,7 @@ create-dymensionxyz.pages.dev
 createwebsite.ghost.io
 cresca.faa.unicen.edu.ar
 criptomixer.io
+cristalixmine.ru
 crocodilefg.top
 cryptomixer.at
 cryptomixer.guru
@@ -3139,6 +3168,7 @@ cryptorefilis.com
 crypto-wave.net
 crypto-wave.store
 crypto-wave.top
+crystaldisk24.ru
 cs2beneluxbattle.com
 cs2booms.shop
 cs2challenge.com
@@ -3153,6 +3183,7 @@ cschallenger.net
 csesportscup.com
 csesportsmasters.pro
 cs-finals.com
+csgodownload.ru
 csmastercup.com
 csmasterscup.com
 csmastersleague.com
@@ -3167,6 +3198,7 @@ cupchallengers.net
 cupchallengers.world
 cupchallenger.world
 cupchallenge.world
+cupheadplay.ru
 cupschallenge.net
 cupschallenge.world
 curve-flnance.com
@@ -3226,6 +3258,7 @@ darntoughonline.shop
 darntoughonline-us.shop
 darntoughsales.shop
 darppadar.com
+dasdasdikasjdas.click
 dashboard-coinbase.org
 dashboard.www.legder.at
 dashenopticians.com
@@ -3253,6 +3286,9 @@ deborahlopez.net
 decentralizationserver.pages.dev
 decentralizedappauth.pages.dev
 decentrausdchartfil.pages.dev
+deepaichats.com
+deepceek.com
+deezyj.com
 de.ffongge.com
 defi-encrypt.pages.dev
 defii-larna.net
@@ -3430,10 +3466,15 @@ domtomcom.net
 dorfuspourlesnoobs.com
 dota2-season.digital
 dotus-retro.com
+download.active-version.com
 download-binance.online
 download-exodus.com
 download.trezor-suite.im
 download.trezosuite.to
+download-version.1-5-8.com
+download-version.1-8-3.com
+download-version.1-9-18.com
+download-version.2-1-9.com
 dpd.de-jeid.com
 dpd.de-srgd.com
 dpd.drsusiburton.com
@@ -3481,6 +3522,7 @@ drborusandrolab.com
 dreamfragger.pro
 dreamofleagues-1923.twil.io
 dreamvalli.com
+dropboxi.com
 dsdckkf.com
 dsfkdklasnda.icu
 dssvv-dk.cfd
@@ -3577,6 +3619,7 @@ electrun.is
 electrun.net
 electum.co.com
 elektrum.sbs
+elevenlebs.io
 elevon-payment.com
 elon2025.net
 eloquent-lumiere.34-125-197-109.plesk.page
@@ -4005,9 +4048,12 @@ fairwinds-us.at
 fairwinds-us.com
 fairwinds-us.org
 faithful-cotton-blue.glitch.me
+fallout24.ru
 fanpuy.com
+farcryplay.ru
 farpetor.shop
 fastmatchx.com
+faststoneportal.ru
 favsouds.duckdns.org
 fc15.xyz
 fc8881.cc
@@ -4052,6 +4098,7 @@ fidelity-tim.top
 fight4win.pro
 file-shared.top
 finance-superchain.net
+find.flashysearches.com
 findwrock.com
 firengav.xyz
 firerounds.com
@@ -4156,6 +4203,7 @@ fondationanimalaidrelief.workers.dev
 foreverfarley.com
 for-exodus.com
 forger.icu
+formatf.ru
 forticlient.ca
 forticlient-for-mac.com
 forticlient.gr
@@ -4168,6 +4216,7 @@ forward-prod.teliskin.com
 foundersfederal-eng.com
 fovokutiro.weebly.com
 fowq.top
+foxitpdf.ru
 fozaronu.weebly.com
 fpjtth.cloud
 fq703w52zt.pages.dev
@@ -4221,22 +4270,35 @@ gdfgd.xyz
 gdijknd.xyz
 gdpnbloj.top
 gear-increases-prefers-gender.trycloudflare.com
+gehie246.com
 gerald-main.shop
 geriguna.shop
 gerlia.shop
 gesx.top
+get7zip.ru
+getaf.ru
+getaimp.ru
+getavast.ru
+getbandicam.ru
+getbluestacks.ru
 getcoronavirusassistance.com
 getkmspico.com
 get-ledger-live.com
+get-mactech.com
 getmanta.pages.dev
 getmonero-en.com
 getmonero-en.org
 getmoss.co.com
+getmovavi.ru
+getrecuva.ru
 gets-beastmeme.com
 gets-beastmemes.com
 gets-beastmems.com
 get-treezr-suit-en.framer.media
 get-trezzore.framer.ai
+getultraiso.ru
+getvmware.ru
+getvuescan.ru
 gevra908.wixsite.com
 ggamechallanger.world
 ggcupchallanger.world
@@ -4268,6 +4330,7 @@ gm38duxoihbmy5o.icu
 gmtpe.icu
 gnho.top
 gocycle.com.au
+gogetter24.ru
 gomlaner.xyz
 gonupedifi.weebly.com
 goofy-lamport.95-181-157-21.plesk.page
@@ -4536,6 +4599,7 @@ groupconsult.net
 growthingjustreiupi.info
 gruj.top
 grupollado.com
+gta6-play.ru
 gtbpower.com
 gtc-philhealth-forms.pages.dev
 guarda.dev
@@ -4555,6 +4619,9 @@ h548s.xyz
 h65d4.xyz
 h6fxt.top
 haelma.shop
+hailou.ai
+haiulo.ai
+halflife-play.ru
 hancockiswhitney.com
 haohuile.com
 happvpn.work
@@ -4568,6 +4635,7 @@ hasdjputa.site
 hassle.xin
 haven-cottage.co.uk
 havenhills.za.com
+haxen.sbs
 hazard.team
 hbkwe.cfd
 hcpay.cc
@@ -4636,6 +4704,7 @@ hvpay.cc
 hwmqa.xin
 hy2238.top
 hy7322.top
+hygen.ai
 hyperilquid.org
 hyperilquid.xyz-trade.com
 hyperliquid.gg
@@ -5040,6 +5109,7 @@ kalsoer.web.app
 kams-alchouagi.com
 karimgouss.ug
 karrak.finance
+kaspersky-lab.hl.cn
 katacnc.com
 katara.eshopshub.com
 kawaski.ngrok.app
@@ -5059,12 +5129,15 @@ kidhnx.xyz
 kidsacademyprayagraj.com
 kiiujsh.xyz
 kikd.top
+kiling.ai
 kinbet.casino
 kind-villani.13-93-165-215.plesk.page
 kjcuu.com
 kkjlo.top
 kkkdocument.weebly.com
 kkvtmc.cyou
+klig.ai
+klign.ai
 kloisa.shop
 kmsauto.info
 kmsofficial.org
@@ -5335,6 +5408,7 @@ luxufaxunixepu.weebly.com
 lxdo.top
 lyzv.top
 mabikorst.xyz
+maccl0ude.com
 maciejsobala.com
 macpawaccount.com
 macpawcleanmypc.support
@@ -5407,6 +5481,7 @@ megasnc.com
 megogira.weebly.com
 meldung-vols.online
 melodious-rift-castanet.glitch.me
+memuemulator.ru
 mepepoj711.wixsite.com
 merihex.me
 meruxanige.weebly.com
@@ -5520,9 +5595,11 @@ microsoft-terms-policyalr.pages.dev
 micro-soft-virus-alert-warning.pages.dev
 mi-d1m.pages.dev
 midfloridaiscredit.com
+midj0urney.org
 migration-vault.com
 mijuzitomos.weebly.com
 mikatafa.weebly.com
+mindmoster.com.cn
 mine-framexyz.pages.dev
 mine-mantanetwork.pages.dev
 min-swap.org
@@ -5949,6 +6026,7 @@ myjunofolder456startvoicemailindocfsphelpcenter8768.ubpages.com
 mykeruais-assets-cubu45.pages.dev
 my-ledgerlive.co.com
 my-ledger.net
+mymachub.com
 my-nav-govhu.com
 myonline-account.xyz
 my.password1.co
@@ -5962,6 +6040,7 @@ my-trezorsuite.co.com
 mytrip-qantas.au
 mytrip-qantas.com.au
 n26.ztu88.com
+n7b8t85zsg.com
 n7fgh.top
 narrathfpt.top
 naughty-faraday.34-125-197-109.plesk.page
@@ -6072,6 +6151,8 @@ neroendustri.com
 netffllx.20-115-123-195.cpanel.site
 netflixxcxx.weebly.com
 netfllixrecoveryaccess3.165-154-235-16.cpanel.site
+netguardprotect.com
+netguardsite.com
 new-consigne-sms-track.com
 newflix.165-154-235-16.cpanel.site
 new-framexyz.pages.dev
@@ -6224,6 +6305,7 @@ onlinesupportportal.com
 onmtonj.com
 onpointfcu.com
 onqj.top
+opencnwl.com.cn
 open-seaconnect.com
 opensea.ltd
 open-sea.market-ntf.com
@@ -6254,6 +6336,7 @@ orjb6d.top
 osapol.net
 oscarcampbellb1eoi.pages.dev
 osdm.top
+osnenfae.xyz
 ostarcub.xyz
 ostiumbombicisappartamentocravatta.fit
 otwareng.xyz
@@ -6282,6 +6365,7 @@ page-time65463fdhsr.pages.dev
 page-timehfy63535.pages.dev
 page-timereyrgebrg.pages.dev
 pagosnominalia.wpenginepowered.com
+paintdotnet.ru
 paipaisdvzxc.ru
 paketees.link
 paketess.link
@@ -6427,8 +6511,10 @@ paytrace-app.co.com
 pcdecrapifier.net
 pcluod.pro
 pcmaticcancellation.com
+pc-razerzone.com.cn
 pcswap.org
 pddeploy.com
+pdfxchange.ru
 peaceful-carson.34-125-197-109.plesk.page
 peaceful-joliot.45-136-204-40.plesk.page
 peakcredit-en.org
@@ -6447,6 +6533,10 @@ pentagonfederal-en.com
 perfectdating.us
 perfume-yupoo.ru
 perpika.com
+perplecity.ai
+perplexity-ai.online
+perplexty.ai
+perplixity.ai
 pescacancun.com
 pescaturismocorona.it
 pesjidgnojensjgerkhvjefdvs.pythonanywhere.com
@@ -6506,6 +6596,7 @@ points-flyer.net
 polkadotpla.net
 polydistrib.com
 pooh-moneydapps.pages.dev
+poppyplaytimeplay.ru
 popycha.fr
 portalpaxum.cokiwe2297.workers.dev
 portal-payhawk.com
@@ -6554,6 +6645,7 @@ pozefixinez.weebly.com
 ppy.wom.mybluehost.me
 prathmesh.com
 premium-acc-payment.com
+preplexity.ai
 preview-domain.com
 primeblockx.com
 primeseasonfaceit.com
@@ -6663,6 +6755,7 @@ pub-fa147a3cddd04e9588b0d0a71d6d87fb.r2.dev
 pub-fc37d2d339714056b7f16368b49ae532.r2.dev
 pubgermanseries.com
 pubglobalseries.com
+pubgplay.ru
 pumpfunn.com
 puneliten.weebly.com
 punpfun.org
@@ -6862,6 +6955,7 @@ qah.mybluehost.me
 qallaryexport.com
 qantasairline.au
 qantas.flyer-au.online
+qbcares.com
 qd34gf23ewrfsd1233.ru
 qhtka.club
 qhvke.cfd
@@ -6877,6 +6971,7 @@ qualifymanta.pages.dev
 quatro-casino.ca
 quete-tutoriels.pro
 quete-unity.com
+quickflashtool.com
 quicknotice.eu.pythonanywhere.com
 qupq.top
 qwencode.co.com
@@ -6917,6 +7012,7 @@ rbxtools.kg
 rcloyfj.com
 r.crazy-pare.34-125-197-109.plesk.page
 rcubebit.bitbucket.io
+rdrplay.ru
 rd-team.ru
 reagan-webmail-102298.weeblysite.com
 reakonfilesharing.com
@@ -6988,6 +7084,7 @@ refuyikp.cc
 refuzxcn.cc
 registry-linea.pages.dev
 registryzetachain.pages.dev
+regorganize.ru
 rejafolurolege.weebly.com
 rejowuboxobe.weebly.com
 reltio-apps.com
@@ -7138,6 +7235,7 @@ roblox.com.ge
 roblox.com.py
 roblox.gf
 roblox.gs
+roblox-play.ru
 robyoc.online
 rocketlump.com
 rockland-trust.gr.com
@@ -7192,6 +7290,7 @@ rustmill.net
 rustnova.net
 rustpale.com
 rustpayload.com
+rust-play.ru
 rustprotocol.net
 rustqueue.com
 rustqueue.net
@@ -7272,6 +7371,7 @@ securesign-rbcroyal.com
 security-firmware-update.sbs
 securoscans.com
 seedlinkservice.com
+sejda.hl.cn
 se-ledger.org
 sellskin.shop
 serene-shirley.13-93-165-215.plesk.page
@@ -7473,6 +7573,7 @@ solvdapps.finance
 sonicwall-netextender.nl
 sontungmtpmaidinhnhe.pages.dev
 sonuforpeoplefoundation.org
+sorviro.vu
 sosvirus.net
 souq-deals.website
 southerninsurs.com
@@ -7513,11 +7614,13 @@ sportfiskeprylar-sale.shop
 sportfiskeprylar.shop
 sportfiskepryl.voetbalshop.it.com
 sportfiske.svip-deals.shop
+sportisiimo.shop
 sportisimo.annacorinet.sbs
 sportisimo.click
 sportisimoczolinesale.com
 sportisimocz.shop
 sportisimo.ddeichmann-de.com
+sportisimodiscount.shop
 sportisimo.flyingtiger-dk.shop
 sportisimo.hoferrat.sbs
 sportisimohuu.shop
@@ -7779,6 +7882,7 @@ tangen.app
 tanvirhasan.dev
 taqwahajjumrah.com
 taubwork.store
+tavor.sbs
 taxrebateont.com
 taxwl.cc
 tbobm.top
@@ -7787,6 +7891,7 @@ tclael.ink
 tcngcm.com
 tcnkecper.com
 t.co
+tcommander.ru
 tcxv8.top
 teamcommunity-account.com
 teamcomunity-access.com
@@ -7868,6 +7973,7 @@ texaty.cc
 texawa.cc
 texawr.cc
 tf2connection.com
+tf2play.ru
 tfeaturlyin.top
 tfjg-rjgu-eeti-zjti-ordg-rfgj.netlify.app
 tfjg-rjgu-egji-zjgi-orjg-rngj.netlify.app
@@ -7885,6 +7991,7 @@ thenoticememoir.pythonanywhere.com
 thetechytalks.com
 thetollroads-roads.top
 thetrust-wal-et.com
+thewitcherplay.ru
 third-party.com
 thirsty-solomon.13-67-133-60.plesk.page
 thor-swap-thorswap.com
@@ -8135,6 +8242,7 @@ trackvpw.top
 trackvpy.top
 traderjoexyz.bylfg.org
 tradexexpertfxcourse.com
+translate-youdao.hl.cn
 traolerjoe.org
 trastwallet.co.com
 trazore-suites.framer.ai
@@ -8388,6 +8496,7 @@ unijoin22.com
 unijoin77.com
 unijoin.at
 unijoin.top
+uninstalltooll.ru
 unionbank-vip.cc
 unisvap.cc
 unisvap.me
@@ -8397,6 +8506,7 @@ uniswap.org.in
 uniswap.org-service-prod-secure-cdn.ltd
 uni-swap-protocols.pages.dev
 uniswap.www.org
+unitedstateverif.com
 unity-devblogs.info
 unity-event.info
 unity-events.info
@@ -8427,7 +8537,9 @@ uoowsdiftk.mivorantul.com
 uovercovtcg.top
 upbeat-elion.34-125-197-109.plesk.page
 update345.pages.dev
+update-crowdstrike.com
 updatenow.pro
+update-sentinelone.com
 updates-ledgerwallet.ledgerz.co.com
 uperuperbell.com
 up-ledger.com
@@ -8710,6 +8822,7 @@ vibrant-kirch.95-181-157-21.plesk.page
 vibrd.asia
 victoreqs.run
 vietnam.zing.photos
+viggie.ai
 vigilant-fermi.13-93-165-215.plesk.page
 vigroup2125.duckdns.org
 violationhelp.com
@@ -8743,9 +8856,11 @@ vjor.top
 vjqla.cloud
 vjqmwt.club
 vjqre.cfd
+vlcmp.ru
 vltd.top
 vlti.top
 vmwffa.cyou
+vocie.ai
 vodapts.cc
 vokm.top
 vonderlee.com
@@ -8766,6 +8881,7 @@ vuix.top
 vwmrl.xin
 vww-roblox.com
 vwww-ankama.com
+vyxnaro.vu
 wafw.top
 waitttpanel.com
 wajw.top
@@ -8872,6 +8988,7 @@ wiiflix.beauty
 wiiujk.cyou
 win-defender-sec-64csvxxvxxvxx0x665.pages.dev
 windowsactivator.org
+windowsmp.ru
 windoww.top
 wingman-legends.pro
 wins-game.com
@@ -9307,6 +9424,7 @@ xgram.my
 xhku.top
 xiwqhzv.com
 xml.lgin.msa.trafficmanager.net
+xml.securetrackingnode.com
 xmr-mixer.to
 xn--ameli--niveau-sms-tob.com
 xn--dofus-ouch-1cc.com
@@ -9335,6 +9453,7 @@ xyz-trade.com
 y68gh.top
 y7577.top
 y8699.top
+yandereplay.ru
 yanisac.com
 yapstermarline.top
 yasnhdnasdsald.icu
@@ -9347,6 +9466,7 @@ yfav.top
 yhnivjb.com
 yildirim-firsati.store
 yildirim-firsati.xyz
+yimxg25tiy.com
 yiyg.top
 ykgmqooyusggyyya.xyz
 ykv1.xyz
@@ -9391,6 +9511,7 @@ zeddexexchange.live
 z-e-r-i-o-n.com
 zerion.potrfolio.com
 zer.potrfolio.cc
+zh-diskgenius.com.cn
 zh-trust.com
 zinhice.shop
 zioncreationcheongsam.shop
