@@ -180,6 +180,8 @@ anesthwtcm.run
 anjpvv.top
 anonymixer.biz
 anonymixer.co
+anonymixer.org
+anonymixer.to
 anopting.xyz
 anr-hotel.world
 antigravity-ide-google.com
@@ -369,6 +371,7 @@ baidu-pan.com.cn
 baliancer.com
 baliancer.net
 balneariodelugo.com
+baltex.cc
 bananagun.fi
 bananagun-io.com
 bankofideas.org.uk
@@ -416,6 +419,7 @@ best-coin-mixers.com
 bestmix.ltd
 bestworldcats.com
 bestyupoo.com
+betkarma.org
 bg12g.top
 bgp01.icu
 bgp01.sbs
@@ -593,9 +597,12 @@ bitflyerapp.com
 bitflyer-global.com
 bitflyer-ja.free.nf
 bitflyer.sviluppo.host
+bitmix.app
 bitmixlist.io
 bitnobweb-app.surge.sh
 bitwarden-vault.org
+bitxer.net
+bitxer.org
 bj5cqt.webwave.dev
 bkengineersindia.com
 bkskhcil.top
@@ -611,6 +618,8 @@ bloxtools.st
 blswap.org
 blueevolution.it
 blurverse.pages.dev
+bmix.cc
+bmix.to
 bmoalto-login.com
 bmosecuredlogin.com
 bnc6d.xyz
@@ -886,10 +895,14 @@ coinbase-smartwallet-app.vercel.app
 coinbase-support-beryl.vercel.app
 coinbase-virid-three.vercel.app
 coincmi.com
+coincraddle.co
 coinomi.bz
 coinomi.co.com
 coinomi.fi
 coinomi.ing
+coinomize.com
+coinomize.in
+coinomize.org
 coinomize.sbs
 coinomize.xyz
 coin-qr.to
@@ -3162,6 +3175,7 @@ criptomixer.io
 cristalixmine.ru
 crocodilefg.top
 cryptomixer.at
+cryptomixer.eu
 cryptomixer.guru
 cryptorafill.com
 cryptorefilis.com
@@ -3235,6 +3249,7 @@ cvxsazx.cfd
 cyberleague-auth.com
 cybersportsmode.world
 cycspw.webwave.dev
+cyphergoat.org
 cyprupost.help
 cyvnuvf.com
 d0rf0.top
@@ -3519,6 +3534,8 @@ dquj.top
 draschool.org
 dr-blanca-mhfscak.work
 drborusandrolab.com
+dreadpirate.co
+dreadpirate.to
 dreamfragger.pro
 dreamofleagues-1923.twil.io
 dreamvalli.com
@@ -4128,6 +4145,9 @@ flaexpr.cc
 flamboyant-curran.52-148-188-66.plesk.page
 flameshamer.shop
 flashexspress.com
+flashift.io
+flashmixer.net
+flashmixer.org
 flat-wildflower-f954.fondationanimalaidrelief.workers.dev
 flhsmvdih.click
 flhsmvdik.click
@@ -4271,6 +4291,8 @@ gdijknd.xyz
 gdpnbloj.top
 gear-increases-prefers-gender.trycloudflare.com
 gehie246.com
+genesismix.io
+genesismix.org
 gerald-main.shop
 geriguna.shop
 gerlia.shop
@@ -4909,6 +4931,7 @@ instagram-usman-haider.vercel.app
 instagram-video.vercel.app
 instagram-web-clone.vercel.app
 install-ledger.live
+instaswap.cc
 insurebitbox.com
 interbank.mobi
 intrinsicisle.za.com
@@ -4980,6 +5003,7 @@ joinmarket.cloud
 join-slash.co.com
 join-victory-hub.com
 joir.top
+jokermix.org
 jolly-keldysh.34-125-197-109.plesk.page
 jozanekcz.shop
 jozaneksale.shop
@@ -5097,6 +5121,8 @@ jupiter-exchange.org
 juptierswap.net
 jurikozian.shop
 juronika.com
+justmix.cc
+justmix.to
 jvbvmdl.com
 jvenysa.duckdns.org
 jynv.top
@@ -5611,10 +5637,18 @@ mistitis.ug
 mithilaonline.com
 mivezosikobo.weebly.com
 mixeraggregator.com
+mixerdream.io
+mixerdream.net
 mixero.biz
+mixero.com
+mixero.cx
+mixero.money
+mixero.org
 mixero.top
 mixtum.at
 mixtum.biz
+mixtura.io
+mixtwix.org
 mjeo.top
 mjqxa.xin
 mlci.top
@@ -6193,6 +6227,7 @@ nocpmmda.qpon
 nodegoai.com
 nodego.network
 nodesappfix-io.pages.dev
+nokycscore.io
 nordlayer-vpn.com 
 nordpass-login.org
 notifications-lucky-cake-eastcloud67.fresfst.workers.dev
@@ -6320,6 +6355,7 @@ optimistic-wright.34-125-197-109.plesk.page
 opttomie.com
 oqlwnsbdh.com
 oraaapp.com
+orangefren.co
 orbiferfi.com
 orbiterfenance.org
 orbitertake.com
@@ -6343,6 +6379,7 @@ otwareng.xyz
 ountab.com
 overcovtcg.top
 owansuemo.weebly.com
+owlmix.org
 owner-vacat10n.sbs
 owsf.top
 ozpu.top
@@ -6501,6 +6538,7 @@ paypal-c.vercel.app
 paypal-integration-carding.vercel.app
 paypal-pro-finance.vercel.app
 payread.cc
+paysale.top
 paysaxn.cc
 paysnse.vip
 paysnst.vip
@@ -7488,6 +7526,7 @@ sfp.gr.com
 sgp1.digitaloceanspaces.com
 shabenconstructions.com
 shapebtc.my
+shapeshift.cc
 shared-b0fjhewe365filow.online
 sharp-kowalevski.34-125-197-109.plesk.page
 sheeeshesshh.top
@@ -7857,6 +7896,7 @@ suverattsummaryupdatehelpcenterfolder6463293.ubpages.com
 swap-cow.top
 swap-ether.site
 swapgate.my
+swapzone.org
 swedcorry.stefneyv.com
 swiftblockresolve.pages.dev
 swisspasslogin.serv00.net
@@ -7995,6 +8035,9 @@ thetrust-wal-et.com
 thewitcherplay.ru
 third-party.com
 thirsty-solomon.13-67-133-60.plesk.page
+thormixer.net
+thormixer.org
+thorswap.cx
 thor-swap-thorswap.com
 thorswap-v2.xyz
 thor-swap.xyz
@@ -8365,6 +8408,7 @@ trx-mixer.com
 tryhardcup.pro
 trzorisuite.m-pages.com
 tudou001.usdtio.cc
+tumbler.cc
 tunbridgewellsbusinessawards.uk
 tuskslacx.ug
 tutoriel-quetes.pro
@@ -8496,6 +8540,8 @@ undoc.sbs
 unijoin22.com
 unijoin77.com
 unijoin.at
+unijoin.cc
+unijoin.org
 unijoin.top
 uninstalltooll.ru
 unionbank-vip.cc
@@ -8938,6 +8984,7 @@ web-jupiterswap.com
 web-karak-network.org
 web-mellowfinance.com
 webmial.pages.dev
+web-mixer.io
 webonline3.com
 web-orbliter.fi
 webrocketpool.com
@@ -8948,6 +8995,7 @@ web-yearnfinance.com
 webz-ledger.com
 wechallengers.world
 welatera.com
+welivecrypto.io
 welkusters.com
 wellplayed.ug
 werefilledwit.org
@@ -8959,6 +9007,7 @@ w-giftbpi.cc
 wgosuslugi.ru
 whir.guru
 whir.live
+whir-mixer.to
 whitelist-altlayerom.pages.dev
 whitelistalt.pages.dev
 whiteroad.io
@@ -9019,6 +9068,7 @@ wintvvc-uk.cfd
 wisbechguide.uk
 wlkybdd.com
 wmih.top
+wmix.cc
 woex.top
 wolverineas.top
 womclbill.com
@@ -9426,6 +9476,7 @@ xhku.top
 xiwqhzv.com
 xml.lgin.msa.trafficmanager.net
 xml.securetrackingnode.com
+xmr2cex.net
 xmr-mixer.to
 xn--ameli--niveau-sms-tob.com
 xn--dofus-ouch-1cc.com
@@ -9473,6 +9524,7 @@ ykgmqooyusggyyya.xyz
 ykv1.xyz
 yobp.top
 yomix.guru
+yomix.to
 yomix.top
 yonehunqpom.life
 yotpo.com
@@ -9512,6 +9564,7 @@ zeddexexchange.live
 z-e-r-i-o-n.com
 zerion.potrfolio.com
 zer.potrfolio.cc
+zeusmix.org
 zh-diskgenius.com.cn
 zh-trust.com
 zinhice.shop
